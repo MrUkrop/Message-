@@ -1,0 +1,15 @@
+name: AutoAdPlugin
+version: 1.0.0
+main: com.example.autoad.AutoAdPlugin
+api-version: '1.21'
+description: Автоматическая отправка рекламных сообщений в чат
+author: YourName
+commands:
+  autoad:
+    description: Управление рекламными сообщениями
+    usage: /autoad reload
+    permission: autoad.admin
+permissions:
+  autoad.admin:
+    description: Доступ к управлению плагином
+    default: op
