@@ -1,0 +1,16 @@
+# Интервал между отправками (в секундах). 420 = 7 минут.
+interval-seconds: 420
+
+# Каждый элемент списка — ОДИН ЦЕЛЫЙ БЛОК рекламы.
+# Плагин отправляет блоки по очереди: Telegram → Discord → Донат → снова Telegram...
+# Внутри одного блока строки разделяются символом \n.
+# Поддерживается MiniMessage: <gradient>, <bold>, <click:open_url:'...'>, <hover:show_text:'...'>
+messages:
+  # ───────── 1. TELEGRAM (отправляется целиком за раз) ─────────
+  - "<gradient:#229ED9:#66C2FF><bold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</bold></gradient>\n<gradient:#229ED9:#66C2FF><bold>           ✦ TELEGRAM ✦</bold></gradient>\n<aqua>Присоединяйся к нам в Telegram: <click:open_url:'https://t.me/SpellTimeOfficial'><hover:show_text:'<yellow>Нажми, чтобы открыть Telegram</yellow>'><underlined><gradient:#229ED9:#66C2FF>t.me/SpellTimeOfficial</gradient></underlined></click></aqua>\n<gradient:#229ED9:#66C2FF><bold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</bold></gradient>"
+
+  # ───────── 2. DISCORD (отправляется целиком за раз) ─────────
+  - "<gradient:#5865F2:#8EA1FF><bold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</bold></gradient>\n<gradient:#5865F2:#8EA1FF><bold>           ✦ DISCORD ✦</bold></gradient>\n<blue>Заходи в наш Discord: <click:open_url:'https://discord.gg/B6bdF2Xwv'><hover:show_text:'<yellow>Нажми, чтобы открыть Discord</yellow>'><underlined><gradient:#5865F2:#8EA1FF>discord.gg/B6bdF2Xwv</gradient></underlined></click></blue>\n<gradient:#5865F2:#8EA1FF><bold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</bold></gradient>"
+
+  # ───────── 3. ДОНАТ (отправляется целиком за раз) ─────────
+  - "<gradient:#FFD700:#FFA500><bold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</bold></gradient>\n<gradient:#FFD700:#FFA500><bold>           ✦ ДОНАТ ✦</bold></gradient>\n<gold>Покупай донат и будь крутым! <click:run_command:'/donate'><hover:show_text:'<yellow>Нажми, чтобы открыть магазин</yellow>'><underlined><gradient:#FFD700:#FFA500>Открыть магазин</gradient></underlined></click></gold>\n<gradient:#FFD700:#FFA500><bold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</bold></gradient>"
